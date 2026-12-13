@@ -68,8 +68,11 @@ Pick one in the admin panel; each choice shows a live preview.
 
 ```bash
 composer require ernestdefoe/segue
+php flarum extension:enable ernestdefoe-segue
 php flarum cache:clear
 ```
+
+Enabling runs the extension's migration. You can also enable **Segue** in the admin panel instead of the second command.
 
 ## Updating
 
